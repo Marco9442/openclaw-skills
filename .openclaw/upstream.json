@@ -1,5 +1,5 @@
 {
-  "contentSha256": "ee1c642fdcffc0ab9d7c991442bab019a4dc9a2c39012441baeff3d8a4007d97",
+  "contentSha256": "85cc3e3aa11ef9d0f29ba1813e018aabfb943a71f3564a0f3839329a4c5441e3",
   "fileCount": 82,
   "files": [
     {
@@ -222,8 +222,8 @@
     {
       "mode": "100644",
       "path": "github/SKILL.md",
-      "sha256": "3a7d53f4912d20c4b91e7b58452e662ead37a98f6ffc696f7154964cb2fd9f6a",
-      "size": 8690,
+      "sha256": "7f41725d75248600289c093b76ded4b524236d9ac1808166404b00ccff134a12",
+      "size": 8628,
       "sourcePath": "skills/github/SKILL.md"
     },
     {
@@ -578,13 +578,13 @@
     }
   ],
   "license": "MIT",
-  "openclawVersion": "2026.11.8",
+  "openclawVersion": "2026.11.12",
   "pathMapping": "skills/<path> -> <path>",
   "schemaVersion": 1,
   "skillCount": 52,
-  "skillsCommit": "ff9c567e0c30099900c0b9f134abdda488593819",
-  "skillsCommitDate": "2026-11-24T01:11:39Z",
-  "sourceCommit": "56ed4bab1cd080f764612ad40bb021560cd642cc",
+  "skillsCommit": "85d3d6a7a58089ff5e6283d029523854aa0542ff",
+  "skillsCommitDate": "2026-11-29T18:57:48Z",
+  "sourceCommit": "78327f6bf7c8d514b9e39a40bdf88c8ccd970702",
   "upstreamBranch": "main",
   "upstreamOwner": "openclaw",
   "upstreamRepository": "openclaw",
