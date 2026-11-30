@@ -1,5 +1,5 @@
 {
-  "contentSha256": "85cc3e3aa11ef9d0f29ba1813e018aabfb943a71f3564a0f3839329a4c5441e3",
+  "contentSha256": "33a49a9a352deef333730b0009f6bdb19f498fd0f92a022e1a3dcd961aefd7a4",
   "fileCount": 82,
   "files": [
     {
@@ -33,8 +33,8 @@
     {
       "mode": "100644",
       "path": "THIRD_PARTY_NOTICES.md",
-      "sha256": "cc3d82e19142ba1558bfc5b47b387bc9bcb94960f097a11d80295dc66456ea36",
-      "size": 12613,
+      "sha256": "22a4a6a5792c99c23c8ff22c007aa7a8c0755a62075c1b66b4f98adf0486dc6b",
+      "size": 15002,
       "sourcePath": "THIRD_PARTY_NOTICES.md"
     },
     {
@@ -584,7 +584,7 @@
   "skillCount": 52,
   "skillsCommit": "85d3d6a7a58089ff5e6283d029523854aa0542ff",
   "skillsCommitDate": "2026-11-29T18:57:48Z",
-  "sourceCommit": "78327f6bf7c8d514b9e39a40bdf88c8ccd970702",
+  "sourceCommit": "5bdb6e479e8f45248673885eee3c81289eaa9907",
   "upstreamBranch": "main",
   "upstreamOwner": "openclaw",
   "upstreamRepository": "openclaw",
