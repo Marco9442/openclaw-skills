@@ -1,19 +1,19 @@
 {
-  "contentSha256": "33a49a9a352deef333730b0009f6bdb19f498fd0f92a022e1a3dcd961aefd7a4",
-  "fileCount": 82,
+  "contentSha256": "961c9676fc201a5bf5a78c821357286d229bb45d79214cf06355eb0518a8955f",
+  "fileCount": 84,
   "files": [
     {
       "mode": "100644",
       "path": "1password/SKILL.md",
-      "sha256": "31721928c499579bad04ab1a61e14b22b6fd01c5dfa328aa911f9ea3e22ebfdf",
-      "size": 6821,
+      "sha256": "69a6cab1d51ff81f9ebe46998f6f9e0a1c799eb81a034031052c5b412cee31b2",
+      "size": 6834,
       "sourcePath": "skills/1password/SKILL.md"
     },
     {
       "mode": "100644",
       "path": "1password/references/cli-examples.md",
-      "sha256": "7df8fb39623b7cd222766e33255d47c271f772ca53198f256f1270fd9054d20e",
-      "size": 720,
+      "sha256": "a589d01d4957b3b6cf243693a2c33d6cf404b2a7d006339e6a5a70e526490487",
+      "size": 591,
       "sourcePath": "skills/1password/references/cli-examples.md"
     },
     {
@@ -47,15 +47,15 @@
     {
       "mode": "100644",
       "path": "apple-reminders/SKILL.md",
-      "sha256": "08413d063e71c7ad7e4691e81a1063b455b816957ce7898576c2653542e8303d",
-      "size": 3039,
+      "sha256": "bfcda78e85eb198330e666c18098224bafbbeef5492f7ef4a8f95033c34b2c83",
+      "size": 3052,
       "sourcePath": "skills/apple-reminders/SKILL.md"
     },
     {
       "mode": "100644",
       "path": "bear-notes/SKILL.md",
-      "sha256": "10836e95358f59969972c161a38984e4f38695357aa56b51795743c85f55318d",
-      "size": 2651,
+      "sha256": "6b45880de6f837a5a55ba9da31f48ee95fac0d96dfb49df752617ae3e263187d",
+      "size": 2753,
       "sourcePath": "skills/bear-notes/SKILL.md"
     },
     {
@@ -68,8 +68,8 @@
     {
       "mode": "100644",
       "path": "blucli/SKILL.md",
-      "sha256": "977fde68700d0839357acdd3926cd19d646de5be3acbc3d0a1d71e00694bd619",
-      "size": 1022,
+      "sha256": "e62f51de804f6d04eceaeecb007b56b5dcb8d012b0f9c7bb72444e573179ce0e",
+      "size": 1062,
       "sourcePath": "skills/blucli/SKILL.md"
     },
     {
@@ -124,8 +124,8 @@
     {
       "mode": "100644",
       "path": "create-blobster/SKILL.md",
-      "sha256": "768d555075673d642b4a273c4f8fe770e0eea9ec6e8e0d738c29c4bf4b2082d7",
-      "size": 4456,
+      "sha256": "0128b09f970be92add7d225e6311713807e27334e0314e567fb97e13d05943bb",
+      "size": 3519,
       "sourcePath": "skills/create-blobster/SKILL.md"
     },
     {
@@ -145,8 +145,8 @@
     {
       "mode": "100644",
       "path": "create-template/SKILL.md",
-      "sha256": "ed91d4937297d2706b3ee31c2d79716dc5e627cff78facb6a1adfc29fcfc4d9b",
-      "size": 10220,
+      "sha256": "70f71f09ff425b5437acec5dd84dbd66d34f9772f1a4b4688a44ef4dca48eccc",
+      "size": 9924,
       "sourcePath": "skills/create-template/SKILL.md"
     },
     {
@@ -208,29 +208,43 @@
     {
       "mode": "100644",
       "path": "gh-issues/SKILL.md",
-      "sha256": "e7a64973e186211725e18a45d076803abc07915e348fd94691e7acaea367d54a",
-      "size": 6320,
+      "sha256": "14531626d8196cb26baa8a9c5c3ea8ad941aae903ef8033c9225410ed1e37a3b",
+      "size": 3350,
       "sourcePath": "skills/gh-issues/SKILL.md"
     },
     {
       "mode": "100644",
+      "path": "gh-issues/references/issue-fixes.md",
+      "sha256": "4dd387d850b8509eebc25b82d1b70f9bc203df65aa7dae4aa0b1aae91dde9d80",
+      "size": 2753,
+      "sourcePath": "skills/gh-issues/references/issue-fixes.md"
+    },
+    {
+      "mode": "100644",
+      "path": "gh-issues/references/reviews.md",
+      "sha256": "2e6dd7e6300f27c4700541493ae200df7867dfa91adda34d6d476e3d377646bb",
+      "size": 1217,
+      "sourcePath": "skills/gh-issues/references/reviews.md"
+    },
+    {
+      "mode": "100644",
       "path": "gifgrep/SKILL.md",
-      "sha256": "ac3981d030c96e79100328fb4cf84a317cecaef1c4e186d0acca21b9aef0dbe5",
-      "size": 2610,
+      "sha256": "05a694e65340980fdefb61b61708a0402db79d0b42549b32a3d2655fefdf1b81",
+      "size": 2603,
       "sourcePath": "skills/gifgrep/SKILL.md"
     },
     {
       "mode": "100644",
       "path": "github/SKILL.md",
-      "sha256": "7f41725d75248600289c093b76ded4b524236d9ac1808166404b00ccff134a12",
-      "size": 8628,
+      "sha256": "156060646dd07be8b6177403cadae79b6e05f69139117a93a3f75b19ddad8cea",
+      "size": 8582,
       "sourcePath": "skills/github/SKILL.md"
     },
     {
       "mode": "100644",
       "path": "gog/SKILL.md",
-      "sha256": "d54a8e52b1e00bb5d33b46915fd549f8b792ef3a383fe40e92b195d11d2d5255",
-      "size": 6679,
+      "sha256": "c7a1bdb9d430e21e124af309994858aa961f851054f89da94edcb8126d70f41f",
+      "size": 6732,
       "sourcePath": "skills/gog/SKILL.md"
     },
     {
@@ -292,15 +306,15 @@
     {
       "mode": "100755",
       "path": "meme-maker/scripts/meme.mjs",
-      "sha256": "ba2416c7053781c74e056832f4b18f20c059e5223bb3bde4a460b7e5a53013d8",
-      "size": 13419,
+      "sha256": "a3a90afc653458d1cc989634e3e0a394ced59fb7d053d14c74526386182dc22b",
+      "size": 13405,
       "sourcePath": "skills/meme-maker/scripts/meme.mjs"
     },
     {
       "mode": "100644",
       "path": "model-usage/SKILL.md",
-      "sha256": "f4e40f006365acc5f519a55f4efacb6c722788026792e498fcf46dc1a0f0c1d1",
-      "size": 2550,
+      "sha256": "5c45c9c71d5436256053e01b77da8ba908a8ad4e3b06955022fc5c8e8663a80a",
+      "size": 2593,
       "sourcePath": "skills/model-usage/SKILL.md"
     },
     {
@@ -327,8 +341,8 @@
     {
       "mode": "100644",
       "path": "nano-pdf/SKILL.md",
-      "sha256": "d8ab6db7572b0df862820dd3481c14ae306173a1dbcad7f07f9e48ada8efbe91",
-      "size": 954,
+      "sha256": "d5eb723e9ce4e56ee0178c70f6cb5b83394bdc25a23a3a89f9678ad128fc87a3",
+      "size": 1031,
       "sourcePath": "skills/nano-pdf/SKILL.md"
     },
     {
@@ -341,15 +355,15 @@
     {
       "mode": "100644",
       "path": "node-inspect-debugger/SKILL.md",
-      "sha256": "50d2f6828eaf4bbf7ccbaec5af928f9af978e93b7c679b0f3c8afe2a80ab7d52",
-      "size": 3576,
+      "sha256": "85c72061263004fff03b16346321ff34b6a608fb5d05b94c0a7a2798ab77e811",
+      "size": 3572,
       "sourcePath": "skills/node-inspect-debugger/SKILL.md"
     },
     {
       "mode": "100644",
       "path": "notion/SKILL.md",
-      "sha256": "d45e2c1270d58c7878c13467ab27780530de2af89fb8b307c662b5d4859dc555",
-      "size": 3867,
+      "sha256": "dabf8bba7b9d820d9b74a1d54f99a2e00798f2eaef68853be00bedb508386537",
+      "size": 3868,
       "sourcePath": "skills/notion/SKILL.md"
     },
     {
@@ -362,8 +376,8 @@
     {
       "mode": "100644",
       "path": "openai-whisper-api/SKILL.md",
-      "sha256": "afff70c706a9bae250b046b741e9930340ca87cc1689a82d4415dd4d6b45bfa1",
-      "size": 2073,
+      "sha256": "85d3a718d38645530a7fd03814ba55f0262412c492d3a2b3bcb2ef5aa8935ab7",
+      "size": 2269,
       "sourcePath": "skills/openai-whisper-api/SKILL.md"
     },
     {
@@ -376,14 +390,14 @@
     {
       "mode": "100644",
       "path": "openai-whisper/SKILL.md",
-      "sha256": "802e31d7310316fc25a5ec4fbe29308a0897c039cd2ae897f59fc25128ab4644",
-      "size": 914,
+      "sha256": "f7a57cd918a5fb5dad8cafc06e7b3fc106be9fa98c92c01e6b6b700a6fa97b2b",
+      "size": 929,
       "sourcePath": "skills/openai-whisper/SKILL.md"
     },
     {
       "mode": "100644",
       "path": "openhue/SKILL.md",
-      "sha256": "2ab6c80280e9d7f19fa0fdadf8f37f096e30f52012edaaceb2175f513249494c",
+      "sha256": "dcda5b92d5a20859a766b8db24c767fab1212def8d8d7690750f80fdd90bcfc5",
       "size": 2435,
       "sourcePath": "skills/openhue/SKILL.md"
     },
@@ -397,8 +411,8 @@
     {
       "mode": "100644",
       "path": "ordercli/SKILL.md",
-      "sha256": "890a7c2b4bbcec79c894ac9a4b76c11f734fa01b76b258a77e6429230b95a3c8",
-      "size": 2337,
+      "sha256": "fea7700ecfbb998753d126d34e0f1c84c6b25e940316a88453423eedfbf7e808",
+      "size": 2425,
       "sourcePath": "skills/ordercli/SKILL.md"
     },
     {
@@ -418,22 +432,22 @@
     {
       "mode": "100644",
       "path": "python-debugpy/SKILL.md",
-      "sha256": "dd4600a228fcdce153e4e318c2b8644e6f7f3964826958e89b5bae90db4877d3",
-      "size": 2530,
+      "sha256": "e55df1c0129426ceebc77e91d62d8882033897ba6ab72433e0a00c5b0028d2f3",
+      "size": 2473,
       "sourcePath": "skills/python-debugpy/SKILL.md"
     },
     {
       "mode": "100644",
       "path": "sag/SKILL.md",
-      "sha256": "d8efa1bea9d9b441eb289a6f64826b5ded51837a30a66103bb91223f3bb2cc7f",
-      "size": 2353,
+      "sha256": "2bd09e587786f9621cb3db34a74ce8b871a2f92a3370573ce87efdf68f1f9080",
+      "size": 2446,
       "sourcePath": "skills/sag/SKILL.md"
     },
     {
       "mode": "100644",
       "path": "sherpa-onnx-tts/SKILL.md",
-      "sha256": "65ebbb672898bdee4416197b51e54e97d3d934bb4e4507d4a2de5e89db9f8ce5",
-      "size": 4033,
+      "sha256": "2cfb57ef8e5dc0dd61896c1d36c32136703e6870ffc6f359b92c01e2beb4c8e3",
+      "size": 4048,
       "sourcePath": "skills/sherpa-onnx-tts/SKILL.md"
     },
     {
@@ -446,8 +460,8 @@
     {
       "mode": "100644",
       "path": "skill-creator/SKILL.md",
-      "sha256": "7da0631cb21fbd87630b5dbeb48010f66776c28e396c276235f5d245903fa6ed",
-      "size": 2301,
+      "sha256": "a9bb060099135f116dc65fd4f076b2c33017cfb8a325f742723087d6e5f91836",
+      "size": 2481,
       "sourcePath": "skills/skill-creator/SKILL.md"
     },
     {
@@ -460,8 +474,8 @@
     {
       "mode": "100644",
       "path": "skill-creator/scripts/package_skill.py",
-      "sha256": "e11ff77168359159f4768be9c3c06829917e005831cfeadaa7bb28c7761f0cf1",
-      "size": 6152,
+      "sha256": "726f8a777e3d98e6c55570a63694f1d0c16674d8465a351c2bf3295ec90ffd31",
+      "size": 6290,
       "sourcePath": "skills/skill-creator/scripts/package_skill.py"
     },
     {
@@ -495,8 +509,8 @@
     {
       "mode": "100644",
       "path": "sonoscli/SKILL.md",
-      "sha256": "d048a8c8eb9ebbb1e6000baca132f581c7d74bebf81df18f81b11410e466f6e8",
-      "size": 2457,
+      "sha256": "004f612f7a31d8ba0eab212055705f4092693a9afd9f6b8f6c11f2d60b252765",
+      "size": 2547,
       "sourcePath": "skills/sonoscli/SKILL.md"
     },
     {
@@ -509,29 +523,29 @@
     {
       "mode": "100644",
       "path": "spotify-player/SKILL.md",
-      "sha256": "00f506401fa1126278b36412c3b352f288d19449e338d1f54fb843ebab634fba",
-      "size": 1688,
+      "sha256": "7ac168c4e54974f89a3f10165055a12b3b35f14402f6c8a49efd58b93b7e3d3b",
+      "size": 1714,
       "sourcePath": "skills/spotify-player/SKILL.md"
     },
     {
       "mode": "100644",
       "path": "summarize/SKILL.md",
-      "sha256": "b6d9be0ff47e646280a0ff40203823d7ca36913ab1bea25575b2de4afb3cc0df",
-      "size": 2125,
+      "sha256": "12e96fda8b20b60fb3750863cca789b63a2ff00599b839658b9a0e8669001600",
+      "size": 2140,
       "sourcePath": "skills/summarize/SKILL.md"
     },
     {
       "mode": "100644",
       "path": "things-mac/SKILL.md",
-      "sha256": "917110e26bc6a630d614acf47d05e84da5f81fb88c0d263f5987962dca2a05c2",
-      "size": 3390,
+      "sha256": "49a013c42e3aff3319d8412d45de94502d3fc16263aad7db220e6850b027df61",
+      "size": 3405,
       "sourcePath": "skills/things-mac/SKILL.md"
     },
     {
       "mode": "100644",
       "path": "tmux/SKILL.md",
-      "sha256": "8aeaa6f3dfe06d58e09721778b8c9e654bcbd47590f26f442c4dc87c9349c572",
-      "size": 2564,
+      "sha256": "cb27186503ac4355d047e300e61fc1dc6d9ec7cd0a193dd3c9734404bdce769a",
+      "size": 2784,
       "sourcePath": "skills/tmux/SKILL.md"
     },
     {
@@ -551,8 +565,8 @@
     {
       "mode": "100644",
       "path": "trello/SKILL.md",
-      "sha256": "dc524f73bd87b8089d061187bb26add41101ee82e288a1597a2d7b89fd934222",
-      "size": 2956,
+      "sha256": "e8ecf0e3bf61d708e3f7e8dff1e149a18e6e4ab26d0328a5474a8437df073b7e",
+      "size": 3048,
       "sourcePath": "skills/trello/SKILL.md"
     },
     {
@@ -572,19 +586,19 @@
     {
       "mode": "100644",
       "path": "xurl/SKILL.md",
-      "sha256": "0e5e736c382f0943e2c4ab974b593fe5b0b0a6ff7471f56f7ef9db69c19025f6",
-      "size": 2702,
+      "sha256": "87d496e3695f54c48140ab6aabd272db92664cc3a1a0e051f274a5957fe8cd12",
+      "size": 2807,
       "sourcePath": "skills/xurl/SKILL.md"
     }
   ],
   "license": "MIT",
-  "openclawVersion": "2026.11.12",
+  "openclawVersion": "2026.12.1",
   "pathMapping": "skills/<path> -> <path>",
   "schemaVersion": 1,
   "skillCount": 52,
-  "skillsCommit": "85d3d6a7a58089ff5e6283d029523854aa0542ff",
-  "skillsCommitDate": "2026-11-29T18:57:48Z",
-  "sourceCommit": "5bdb6e479e8f45248673885eee3c81289eaa9907",
+  "skillsCommit": "ef913135f2541353c5a95c62d2ca0e04d14a650d",
+  "skillsCommitDate": "2026-12-03T03:59:43Z",
+  "sourceCommit": "7845cf10ca903d734ad378e8740e3c628ddd0f47",
   "upstreamBranch": "main",
   "upstreamOwner": "openclaw",
   "upstreamRepository": "openclaw",

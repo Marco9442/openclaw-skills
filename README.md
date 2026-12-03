@@ -8,13 +8,13 @@
 
 ## 当前镜像
 
-- OpenClaw 版本：`2026.11.12`
+- OpenClaw 版本：`2026.12.1`
 - 上游分支：`main`
-- 同步快照提交：[`5bdb6e479e8f`](https://github.com/openclaw/openclaw/commit/5bdb6e479e8f45248673885eee3c81289eaa9907)
-- `skills/` 最近变更提交：[`85d3d6a7a580`](https://github.com/openclaw/openclaw/commit/85d3d6a7a58089ff5e6283d029523854aa0542ff)
-- `skills/` 最近变更时间：`2026-11-29T18:57:48Z`
+- 同步快照提交：[`7845cf10ca90`](https://github.com/openclaw/openclaw/commit/7845cf10ca903d734ad378e8740e3c628ddd0f47)
+- `skills/` 最近变更提交：[`ef913135f254`](https://github.com/openclaw/openclaw/commit/ef913135f2541353c5a95c62d2ca0e04d14a650d)
+- `skills/` 最近变更时间：`2026-12-03T03:59:43Z`
 - 可识别 Skills：`52`
-- 同步文件：`82`
+- 同步文件：`84`
 - 上游许可证：`MIT`
 - 来源清单：[`.openclaw/upstream.json`](.openclaw/upstream.json)
 
