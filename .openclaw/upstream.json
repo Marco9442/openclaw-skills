@@ -1,5 +1,5 @@
 {
-  "contentSha256": "03f9f5cdad174753d2c77135c92cea0e7103c68c27f17c2fede36abe5c3a2c84",
+  "contentSha256": "78d259d356e74c0182935b42ab45cae3e0c939f5035c3f902fdf5844fffa8cd0",
   "fileCount": 84,
   "files": [
     {
@@ -33,8 +33,8 @@
     {
       "mode": "100644",
       "path": "THIRD_PARTY_NOTICES.md",
-      "sha256": "22a4a6a5792c99c23c8ff22c007aa7a8c0755a62075c1b66b4f98adf0486dc6b",
-      "size": 15002,
+      "sha256": "b7bdd11b1a4e408ad46420ac2b32676d41a8657998e0d2fbd5b72db3cb1aad14",
+      "size": 17794,
       "sourcePath": "THIRD_PARTY_NOTICES.md"
     },
     {
@@ -82,8 +82,8 @@
     {
       "mode": "100644",
       "path": "clawhub/SKILL.md",
-      "sha256": "eda274ec375d1c4a33b4122dccfae0c2d4c7040b7e78307192e3b81483760a2a",
-      "size": 5868,
+      "sha256": "53fe97b8dd77caa53443af0098652209cdb110ece09b3b876666be7cfcd47de4",
+      "size": 6131,
       "sourcePath": "skills/clawhub/SKILL.md"
     },
     {
@@ -596,9 +596,9 @@
   "pathMapping": "skills/<path> -> <path>",
   "schemaVersion": 1,
   "skillCount": 52,
-  "skillsCommit": "3117cd46fbdb22f301e63e6721da59724254a32a",
-  "skillsCommitDate": "2026-12-04T03:37:38Z",
-  "sourceCommit": "f726bcc9582331901a781d549b9afcdeb59d8a47",
+  "skillsCommit": "d540ee61450be0175552be484175af02448b71b9",
+  "skillsCommitDate": "2026-12-05T06:23:56Z",
+  "sourceCommit": "868e7b476d3939a4b50ade2a56e32d1acecc642d",
   "upstreamBranch": "main",
   "upstreamOwner": "openclaw",
   "upstreamRepository": "openclaw",

@@ -10,9 +10,9 @@
 
 - OpenClaw 版本：`2026.12.2`
 - 上游分支：`main`
-- 同步快照提交：[`f726bcc95823`](https://github.com/openclaw/openclaw/commit/f726bcc9582331901a781d549b9afcdeb59d8a47)
-- `skills/` 最近变更提交：[`3117cd46fbdb`](https://github.com/openclaw/openclaw/commit/3117cd46fbdb22f301e63e6721da59724254a32a)
-- `skills/` 最近变更时间：`2026-12-04T03:37:38Z`
+- 同步快照提交：[`868e7b476d39`](https://github.com/openclaw/openclaw/commit/868e7b476d3939a4b50ade2a56e32d1acecc642d)
+- `skills/` 最近变更提交：[`d540ee61450b`](https://github.com/openclaw/openclaw/commit/d540ee61450be0175552be484175af02448b71b9)
+- `skills/` 最近变更时间：`2026-12-05T06:23:56Z`
 - 可识别 Skills：`52`
 - 同步文件：`84`
 - 上游许可证：`MIT`
