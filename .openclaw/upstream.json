@@ -1,5 +1,5 @@
 {
-  "contentSha256": "78d259d356e74c0182935b42ab45cae3e0c939f5035c3f902fdf5844fffa8cd0",
+  "contentSha256": "77f87e7dc9f62810c6fad36f688ebed3d3889485d573603fb95efe7a58e77a88",
   "fileCount": 84,
   "files": [
     {
@@ -334,8 +334,8 @@
     {
       "mode": "100644",
       "path": "model-usage/scripts/test_model_usage.py",
-      "sha256": "67e9715e35f903ac081d4a377a472b154e42a4457b3e66d95fd7776c0ea6c93c",
-      "size": 5128,
+      "sha256": "b3aaffc77363281e4d73cec1616b15f5cd1fb3a45c5f103147d27bd096055402",
+      "size": 4841,
       "sourcePath": "skills/model-usage/scripts/test_model_usage.py"
     },
     {
@@ -592,13 +592,13 @@
     }
   ],
   "license": "MIT",
-  "openclawVersion": "2026.12.2",
+  "openclawVersion": "2026.12.4",
   "pathMapping": "skills/<path> -> <path>",
   "schemaVersion": 1,
   "skillCount": 52,
-  "skillsCommit": "d540ee61450be0175552be484175af02448b71b9",
-  "skillsCommitDate": "2026-12-05T06:23:56Z",
-  "sourceCommit": "868e7b476d3939a4b50ade2a56e32d1acecc642d",
+  "skillsCommit": "c84186e5599be4a22203893119796df0478c4f9e",
+  "skillsCommitDate": "2026-12-08T01:43:48Z",
+  "sourceCommit": "2fc5a4c3dfd6371d2f9cb9a9274f61b7254b584b",
   "upstreamBranch": "main",
   "upstreamOwner": "openclaw",
   "upstreamRepository": "openclaw",
