@@ -1,5 +1,5 @@
 {
-  "contentSha256": "9329df847070fc1405fdd160998d58d5b300ec63c8bd20030d81f7d2e0e8c481",
+  "contentSha256": "53fac0a663cd0e307f41f2d7213227e46f24fd290cf909058b01d62622d8b3bc",
   "fileCount": 84,
   "files": [
     {
@@ -33,8 +33,8 @@
     {
       "mode": "100644",
       "path": "THIRD_PARTY_NOTICES.md",
-      "sha256": "3e0d68ac300be099190fc50a258592c51c0521b4f21921b6452c8b4e4262a3d8",
-      "size": 19133,
+      "sha256": "b7bdd11b1a4e408ad46420ac2b32676d41a8657998e0d2fbd5b72db3cb1aad14",
+      "size": 17794,
       "sourcePath": "THIRD_PARTY_NOTICES.md"
     },
     {
@@ -257,8 +257,8 @@
     {
       "mode": "100644",
       "path": "healthcheck/SKILL.md",
-      "sha256": "b41044aeb25afe95daa5c8ef6f2d6b8d197f6a0b113b0888deaa4dd69e42b59b",
-      "size": 2909,
+      "sha256": "394c1bb18cea6f5c9bda150aebbc6a4b7253a8245561588aa0273cbbfc7a7f1b",
+      "size": 2861,
       "sourcePath": "skills/healthcheck/SKILL.md"
     },
     {
@@ -592,13 +592,13 @@
     }
   ],
   "license": "MIT",
-  "openclawVersion": "2026.12.7",
+  "openclawVersion": "2026.12.10",
   "pathMapping": "skills/<path> -> <path>",
   "schemaVersion": 1,
   "skillCount": 52,
-  "skillsCommit": "9873e3aaa622c3ef12c8f656b624fa513b6d1cf8",
-  "skillsCommitDate": "2026-12-10T15:02:32Z",
-  "sourceCommit": "ca5d9ca762d408f4dc1bb5d5140c408d4d823f87",
+  "skillsCommit": "039f94d7fe329a24bd41ddc3c18be62655890c7e",
+  "skillsCommitDate": "2026-12-11T23:37:42Z",
+  "sourceCommit": "8ce3a6fb994aa36a4571a9675e7a7d9377a56df1",
   "upstreamBranch": "main",
   "upstreamOwner": "openclaw",
   "upstreamRepository": "openclaw",
